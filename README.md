@@ -18,4 +18,4 @@ Final year Engineering Student passionate about Low-Latency Systems, Backend Dev
 ---
 
 ### 📫 Connect with Me
-- **LinkedIn:** [https://www.linkedin.com/in/dev-shrivas-9649522b2]
+- **LinkedIn:** [Dev Shrivas] [https://www.linkedin.com/in/dev-shrivas-9649522b2]
