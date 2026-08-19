@@ -1,6 +1,6 @@
 # Hi there, I'm Dev Shrivas 👋
 
- final year Engineering Student passionate about Low-Latency Systems, Backend Development, and C++ Performance Optimization.
+Final year Engineering Student passionate about Low-Latency Systems, Backend Development, and C++ Performance Optimization.
 
 ---
 
